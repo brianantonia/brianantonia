@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Brian Antonia 👋
 
-<!--
-**brianantonia/brianantonia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate Computer Science Student focused on Software Engineering and Application Development. I enjoy building efficient solutions, learning new tech stacks, and solving complex problems through clean code.
 
-Here are some ideas to get you started:
+💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing a degree in **Computer Science**
+- 🔭 Working on personal software engineering projects and exploring modern web development
+- 🛠️ Interested in Software Architecture, Backend Systems, and Full-Stack Development
+- 🎯 Goal: Building scalable, impact-driven software applications
+
+🛠️ Tech Stack & Tools
+
+Languages:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+
+Developer Tools:
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+
+---
+
+
